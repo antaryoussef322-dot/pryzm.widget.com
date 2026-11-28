@@ -1,0 +1,6 @@
+{
+  "name": "Neon Horizon OS",
+  "description": "Interactive iPhone 13 Neon Horizon OS launcher, WidgetKit studio, PNG icon & wallpaper exporter, and SwiftUI source pack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
